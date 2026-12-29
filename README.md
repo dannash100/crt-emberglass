@@ -1,10 +1,9 @@
 # crt-emberglass
 
-![Princess Crown](screenshots/princess-crown.png)
-
-![Baroque](screenshots/baroque.png)
-
-![Cannon Spike](screenshots/cannon-spike.png)
+| | |
+|---|---|
+| ![Princess Crown](screenshots/princess-crown.png) | ![1944](screenshots/1944.png) |
+| ![Alpha Mission II](screenshots/alpha-mission-ii.png) | ![Cannon Spike](screenshots/cannon-spike.png) |
 
 A warm, glowing CRT shader for RetroArch, built for small 640x480 handhelds. It was made and tuned on an Anbernic RG405M, where it holds full speed on everything tested so far, from SNES to Dreamcast.
 

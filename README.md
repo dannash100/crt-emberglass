@@ -28,8 +28,6 @@ Dark glows are dithered to 6 bits per colour. Cheap handheld screens can't show 
 | `crt-emberglass` | Most consoles |
 | `crt-emberglass-rgb` | Arcade and Dreamcast. No composite blur, so it's sharper |
 | `crt-emberglass-blend` | Mega Drive and other games that use dithering for transparency |
-| `crt-emberglass-blend-bright` | The same, brighter |
-| `crt-emberglass-bright` | Default look, brighter |
 
 ## Seeing rings around bright logos?
 
